@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoDescarta | Apresentação do Projeto</title>
+<style>
+:root{--roxo:#6653a6;--lilas:#e8e1ff;--rosa:#f8e5f2;--verde:#176448;--texto:#292638;--fundo:#fbf9ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.65 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(135deg,#e9e2ff,#fbe8f4);padding:64px 8%;text-align:center;border-bottom:5px solid var(--roxo)}
+header .tag{display:inline-block;background:white;color:var(--verde);padding:6px 14px;border-radius:30px;font-size:.85rem;font-weight:bold}
+h1{font-size:clamp(2.4rem,6vw,4.5rem);color:var(--roxo);margin:14px 0 4px}
+header p{max-width:760px;margin:10px auto;font-size:1.1rem}
+nav{position:sticky;top:0;background:#fff;z-index:5;box-shadow:0 2px 12px #30205018;padding:10px 4%;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+nav a{color:var(--roxo);text-decoration:none;font-weight:bold;font-size:.9rem}
+main{max-width:1050px;margin:34px auto;padding:0 20px}
+section{background:white;margin:24px 0;padding:30px;border-radius:18px;box-shadow:0 5px 24px #3020500c;border:1px solid #eee8fb}
+h2{color:var(--roxo);margin-top:0;border-bottom:2px solid var(--lilas);padding-bottom:9px}
+h3{color:var(--verde);margin-bottom:6px}
+.kicker{color:var(--verde);font-weight:bold;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.card{background:#faf7ff;border:1px solid #e7defa;border-radius:14px;padding:17px}
+.card.pink{background:#fff7fc;border-color:#f4d9ea}
+.pill{display:inline-block;background:var(--lilas);color:#4e3c8b;padding:3px 10px;border-radius:30px;font-size:.8rem;font-weight:bold}
+table{width:100%;border-collapse:collapse;margin:15px 0;font-size:.95rem}
+th,td{border:1px solid #ded7ed;padding:10px;text-align:left}
+th{background:var(--lilas);color:#3f3472}
+tr:nth-child(even) td{background:#fcfaff}
+.note{border-left:4px solid var(--verde);background:#f0faf5;padding:13px 16px;border-radius:8px}
+.warning{border-left:4px solid #c48a36;background:#fff9ed;padding:13px 16px;border-radius:8px}
+.screens{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+figure{margin:0;background:#faf8ff;border:1px solid #e5def4;border-radius:12px;padding:10px}
+figure img{width:100%;height:auto;display:block;border-radius:8px}
+.board-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:18px 0}
+.board-gallery figure{padding:10px}
+.board-gallery img{width:100%;height:auto;display:block;border-radius:8px}
+.link-list{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+a.button.secondary{background:var(--roxo)}
+section p a{overflow-wrap:anywhere}
+figcaption{font-weight:bold;text-align:center;padding:8px;color:var(--roxo)}
+a.button{display:inline-block;background:var(--verde);color:white;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:bold}
+footer{text-align:center;background:#eee8fb;padding:25px;color:#554b75;margin-top:45px}
+small{color:#655d78}
+@media(max-width:600px){section{padding:20px}nav{position:static}table{font-size:.85rem}th,td{padding:7px}}
+</style>
+</head>
+<body>
+<header>
+  <span class="tag">PROJETO DE DESIGN DE INTERFACE HUMANO-COMPUTADOR</span>
+  <h1>EcoDescarta</h1>
+  <p><strong>Descarte correto, campus mais limpo.</strong><br>Uma proposta de sistema para facilitar a identificação de resíduos, localizar pontos de coleta e incentivar hábitos sustentáveis.</p>
+  <p><small>Trabalho avaliativo trimestral • Instituto Federal do Paraná – Campus Palmas</small></p>
+</header>
+<nav>
+<a href="#projeto">Projeto</a><a href="#empatia">Empatia</a><a href="#definicao">Definição</a><a href="#ideacao">Ideação</a><a href="#prototipo">Protótipo</a><a href="#teste">Teste SUS</a><a href="#acessibilidade">Acessibilidade</a><a href="#conclusao">Conclusão</a>
+</nav>
+<main>
+<section id="projeto">
+<span class="kicker">Visão geral</span><h2>1. Apresentação do projeto</h2>
+<p>O EcoDescarta é uma proposta de aplicação voltada à melhoria do descarte de resíduos no ambiente urbano e, inicialmente, no contexto do campus. A ideia é orientar o usuário sobre como separar materiais, indicar locais adequados para descarte e estimular a participação por meio de pontos e recompensas.</p>
+<div class="grid">
+<div class="card"><h3>Problema identificado</h3><p>Lixeiras mal distribuídas ou cheias, dúvidas sobre a separação dos resíduos e dificuldade para encontrar locais de coleta.</p></div>
+<div class="card"><h3>Objetivo geral</h3><p>Facilitar o descarte correto e contribuir para um ambiente mais limpo e sustentável.</p></div>
+<div class="card"><h3>Proposta de valor</h3><p>Informação simples, localização de pontos de coleta e incentivo à reciclagem por meio de recompensas.</p></div>
+</div>
+<div class="link-list">
+<a class="button" href="https://sl1nk.com/l5Fn0GC" target="_blank" rel="noopener noreferrer">Abrir protótipo final</a>
+<a class="button secondary" href="https://l1nq.com/MD0zSLb" target="_blank" rel="noopener noreferrer">Abrir quadro do Miro</a>
+</div>
+</section>
+
+<section id="empatia">
+<span class="kicker">Etapa 1</span><h2>2. Empatia – compreender o usuário</h2>
+<p>Nesta etapa, o foco foi compreender as dificuldades de quem utiliza os espaços do campus e de quem trabalha com a limpeza. O material do projeto apresenta situações como lixeiras cheias, falta de informação sobre o descarte e dificuldade para localizar coletores adequados.</p>
+<h3>Principais necessidades identificadas</h3>
+<ul><li>Encontrar lixeiras e pontos de coleta com facilidade.</li><li>Saber qual resíduo pode ser descartado em cada local.</li><li>Receber orientações objetivas e fáceis de entender.</li><li>Ter um processo rápido, sem muitas etapas.</li><li>Ter motivação para manter o hábito do descarte correto.</li></ul>
+<h3>Registros da etapa de empatia</h3>
+<div class="board-gallery">
+<figure><img src="assets/personas.png" alt="Registro das personas elaborado no Miro"><figcaption>Personas do projeto</figcaption></figure>
+<figure><img src="assets/mapa-empatia.png" alt="Mapas de empatia elaborados no Miro"><figcaption>Mapas de empatia</figcaption></figure>
+</div>
+<h3>Personas consideradas</h3>
+<div class="grid">
+<div class="card pink"><span class="pill">Persona 1</span><h3>Mariana – estudante</h3><p>Jovem que utiliza o campus diariamente e deseja descartar seus resíduos corretamente, mas pode ter dúvidas sobre a separação e sobre onde encontrar lixeiras.</p><p><strong>Necessidades:</strong> instruções simples, localização dos coletores e retorno sobre o descarte.</p></div>
+<div class="card"><span class="pill">Persona 2</span><h3>João Carlos – trabalhador da limpeza</h3><p>Profissional que circula pelo campus e lida com lixeiras cheias e resíduos descartados incorretamente.</p><p><strong>Necessidades:</strong> organização dos pontos de coleta, redução do descarte incorreto e informação clara.</p></div>
+</div>
+<h3>Problema na perspectiva do usuário</h3>
+<p>“Quero jogar o lixo corretamente, mas preciso encontrar uma lixeira adequada e entender rapidamente onde cada material deve ser descartado.”</p>
+</section>
+
+<section id="definicao">
+<span class="kicker">Etapa 2</span><h2>3. Definição – organizar o problema</h2>
+<h3>Registro visual das etapas</h3>
+<div class="board-gallery">
+<figure><img src="assets/etapas-design-thinking.png" alt="Visão geral das etapas do Design Thinking no Miro"><figcaption>Etapas do Design Thinking</figcaption></figure>
+</div>
+<h3>Matriz CSD</h3>
+<p>A matriz CSD organiza o que já é conhecido, o que é considerado provável e o que ainda precisa ser investigado.</p>
+<div class="grid">
+<div class="card"><h3>Certezas</h3><ul><li>Existem lixeiras cheias e problemas de descarte no campus.</li><li>Há dúvidas sobre a separação correta dos resíduos.</li><li>A informação acessível pode ajudar na conscientização.</li></ul></div>
+<div class="card pink"><h3>Suposições</h3><ul><li>Uma aplicação pode facilitar a localização dos coletores.</li><li>Orientações e recompensas podem incentivar o descarte correto.</li><li>Um sistema simples pode aumentar a participação dos usuários.</li></ul></div>
+<div class="card"><h3>Dúvidas</h3><ul><li>Quais locais precisam de mais pontos de coleta?</li><li>Quais recompensas seriam mais interessantes?</li><li>Como garantir que as informações dos pontos estejam atualizadas?</li></ul></div>
+</div>
+<div class="board-gallery">
+<figure><img src="assets/matriz-csd.png" alt="Matriz CSD do projeto no Miro"><figcaption>Matriz CSD do EcoDescarta</figcaption></figure>
+<figure><img src="assets/plano-acao.png" alt="Plano de ação da aplicação no Miro"><figcaption>Plano de ação</figcaption></figure>
+</div>
+<h3>Definição do problema</h3>
+<p>Os usuários encontram dificuldades para identificar o local adequado e a forma correta de descartar determinados resíduos. A falta de orientação e de pontos de coleta facilmente identificáveis pode contribuir para o descarte incorreto e para a desorganização dos espaços.</p>
+<h3>Objetivo específico</h3>
+<p>Desenvolver uma interface que apresente categorias de resíduos, instruções de descarte e pontos de coleta, com navegação simples e recursos de incentivo.</p>
+</section>
+
+<section id="ideacao">
+<span class="kicker">Etapa 3</span><h2>4. Ideação – criar e selecionar soluções</h2>
+<h3>Registros da ideação</h3>
+<div class="board-gallery">
+<figure><img src="assets/crazy-8.png" alt="Registro da atividade Crazy 8"><figcaption>Crazy 8</figcaption></figure>
+<figure><img src="assets/perguntas-projeto.png" alt="Perguntas e respostas para orientar o projeto"><figcaption>Perguntas do projeto</figcaption></figure>
+<figure><img src="assets/fluxo-e-funcionalidades.png" alt="Registro do fluxo e das funcionalidades da aplicação"><figcaption>Fluxo e funcionalidades</figcaption></figure>
+</div>
+<h3>Crazy 8</h3>
+<p>A atividade Crazy 8 foi utilizada para gerar alternativas de telas e funcionalidades em pouco tempo. As ideias registradas no material incluem acesso a informações de descarte, identificação de pontos de coleta, confirmação do descarte e sistema de pontos/recompensas.</p>
+<div class="grid">
+<div class="card"><h3>Ideias priorizadas</h3><ul><li>Tela inicial com busca por tipo de resíduo.</li><li>Mapa com pontos de coleta próximos.</li><li>Orientações de descarte por categoria.</li><li>Confirmação de descarte e pontuação.</li><li>Histórico de atividades e recompensas.</li></ul></div>
+<div class="card pink"><h3>Plano de ação</h3><ol><li>Organizar as categorias de resíduos.</li><li>Desenhar o fluxo de navegação.</li><li>Criar as telas principais.</li><li>Adicionar informações dos pontos de coleta.</li><li>Testar a compreensão e a facilidade de uso.</li></ol></div>
+</div>
+<h3>Fluxo de tarefas proposto</h3>
+<ol><li>O usuário acessa o EcoDescarta.</li><li>Na tela inicial, escolhe ou pesquisa o tipo de resíduo.</li><li>O sistema apresenta orientações de descarte.</li><li>O usuário consulta os pontos de coleta disponíveis.</li><li>Seleciona um ponto e visualiza sua localização e informações.</li><li>Após o descarte, pode consultar os pontos acumulados e o histórico.</li></ol>
+</section>
+
+<section id="prototipo">
+<span class="kicker">Etapa 4</span><h2>5. Prototipação – telas do EcoDescarta</h2>
+<p>O protótipo apresenta uma identidade visual com tons claros, verde associado à sustentabilidade e elementos de navegação organizados. As telas documentadas no material são:</p>
+<div class="screens">
+<figure><img src="assets/tela_1.png" alt="Tela inicial e de acesso do EcoDescarta"><figcaption>1. Acesso e login</figcaption></figure>
+<figure><img src="assets/tela_2.png" alt="Tela principal do EcoDescarta com categorias de resíduos"><figcaption>2. Tela inicial</figcaption></figure>
+<figure><img src="assets/tela_3.png" alt="Tela de descarte consciente com mapa e pontos de coleta"><figcaption>3. Descarte e pontos de coleta</figcaption></figure>
+<figure><img src="assets/tela_4.png" alt="Tela de recompensas e ranking do EcoDescarta"><figcaption>4. Recompensas</figcaption></figure>
+<figure><img src="assets/tela_5.png" alt="Tela de histórico de descartes e indicadores ambientais"><figcaption>5. Histórico</figcaption></figure>
+</div>
+<h3>Funcionalidades previstas</h3>
+<ul><li>Cadastro e acesso à conta.</li><li>Busca e categorias de resíduos.</li><li>Orientações para o descarte consciente.</li><li>Mapa e consulta de pontos de coleta.</li><li>Recompensas, pontuação e ranking.</li><li>Histórico de descartes e indicadores de impacto ambiental.</li><li>Perfil e configurações do usuário.</li></ul>
+</section>
+
+<section id="teste">
+<span class="kicker">Etapa 5</span><h2>6. Teste – avaliação de usabilidade (SUS)</h2>
+<p>O teste foi aplicado com cinco usuários. As respostas foram avaliadas pela escala SUS (System Usability Scale), que utiliza dez questões e gera uma pontuação de 0 a 100.</p>
+<table>
+<thead><tr><th>Participante</th><th>Pontuação SUS</th></tr></thead>
+<tbody>
+<tr><td>Usuário 1</td><td>42,5</td></tr><tr><td>Usuário 2</td><td>42,5</td></tr><tr><td>Usuário 3</td><td>45,0</td></tr><tr><td>Usuário 4</td><td>45,0</td></tr><tr><td>Usuário 5</td><td>60,0</td></tr>
+<tr><th>Média geral</th><th>47,0</th></tr>
+</tbody></table>
+<div class="note"><strong>Resultado:</strong> a média SUS obtida foi de 47 pontos. A referência geral indicada no material de orientação é 68 pontos; portanto, o resultado ficou abaixo dessa referência e aponta oportunidades de melhoria na usabilidade.</div>
+<h3>Interpretação dos resultados</h3>
+<p>O resultado sugere que os usuários ainda podem encontrar dificuldades durante a utilização do sistema. A pontuação mais alta foi 60 pontos e a mais baixa foi 42,5 pontos, mostrando que a experiência não foi percebida da mesma forma por todos os participantes.</p>
+<h3>Melhorias recomendadas a partir do teste</h3>
+<ul><li>Simplificar a navegação e reduzir etapas para chegar às informações.</li><li>Deixar os nomes das categorias e os botões mais claros.</li><li>Destacar a ação principal em cada tela.</li><li>Padronizar ícones, rótulos e posicionamento dos elementos.</li><li>Realizar uma nova rodada de testes após as alterações.</li></ul>
+</section>
+
+<section id="acessibilidade">
+<span class="kicker">Requisitos de interface</span><h2>7. Recursos de acessibilidade</h2>
+<p>Para tornar o EcoDescarta mais inclusivo e fácil de utilizar, recomenda-se aplicar os seguintes cuidados na interface:</p>
+<ul><li>Manter contraste adequado entre texto e fundo.</li><li>Utilizar fontes legíveis e tamanho confortável.</li><li>Não comunicar informações apenas por cores: combinar cores com textos e ícones.</li><li>Usar rótulos claros nos botões e campos.</li><li>Adicionar descrição alternativa às imagens informativas.</li><li>Manter ordem de navegação consistente e compatível com teclado, quando aplicável.</li><li>Apresentar mensagens claras de confirmação e de erro.</li><li>Evitar telas muito carregadas e oferecer instruções objetivas.</li></ul>
+<div class="warning"><strong>Importante:</strong> estes são critérios e recomendações de acessibilidade para orientar a versão final. Só marque como implementado aquilo que tiver sido efetivamente aplicado e verificado no protótipo.</div>
+</section>
+
+<section id="conclusao">
+<span class="kicker">Encerramento</span><h2>8. Considerações finais</h2>
+<p>O desenvolvimento do EcoDescarta permitiu aplicar as etapas do Design Thinking para compreender um problema cotidiano e propor uma solução digital. A pesquisa e a organização das necessidades dos usuários ajudaram a definir funcionalidades como orientação por categoria de resíduo, localização de pontos de coleta, recompensas e histórico.</p>
+<p>A prototipação transformou as ideias em telas e fluxos que podem ser avaliados pelos usuários. No teste SUS com cinco participantes, a média foi de 47 pontos, abaixo da referência de 68 pontos. Esse resultado mostra que o projeto possui uma proposta relevante, mas precisa aprimorar a clareza das informações, a navegação e a facilidade de execução das tarefas.</p>
+<p>Como continuidade, recomenda-se implementar as melhorias identificadas, revisar os recursos de acessibilidade e realizar novos testes. Assim, o EcoDescarta poderá oferecer uma experiência mais simples e contribuir para incentivar o descarte correto e a sustentabilidade.</p>
+</section>
+</main>
+<footer>
+<strong>EcoDescarta</strong><br>Projeto acadêmico – Design de Interface Humano-Computador<br>
+<a href="https://sl1nk.com/l5Fn0GC" target="_blank" rel="noopener noreferrer">Protótipo final</a> ·
+<a href="https://l1nq.com/MD0zSLb" target="_blank" rel="noopener noreferrer">Miro</a><br>
+<small>Material organizado a partir do roteiro, do quadro do projeto e da planilha de teste SUS fornecidos.</small>
+</footer>
+</body>
+</html>
